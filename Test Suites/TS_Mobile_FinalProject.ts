@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_Mobile_FinalProject</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>19f2befb-271b-43d4-b475-966da0f46280</testSuiteGuid>
+   <testCaseLink>
+      <guid>4e3281d0-3f6c-43f3-adaf-5e0a559c5ee9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_01_E2E_Checkout</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>5573fc87-7443-46ab-95b4-f27c7542e394</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_02_ValidasiLogin</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>c16424dd-2d4d-431b-a2cb-8a758cccc054</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/TD_Login</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>c16424dd-2d4d-431b-a2cb-8a758cccc054</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>4abd5e77-d548-402f-bd5f-39882a553c87</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>c16424dd-2d4d-431b-a2cb-8a758cccc054</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>a0895881-874d-4a6a-abfb-65be1367bd89</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>c16424dd-2d4d-431b-a2cb-8a758cccc054</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>scenario</value>
+         <variableId>0aecd1eb-347c-49f5-ac9e-5427e6c71437</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>de8eff37-89b3-4b9b-9b02-9d09bec71e84</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_03_WebView</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+</TestSuiteEntity>

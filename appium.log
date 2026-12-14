@@ -1,0 +1,75 @@
+[38;5;112m[Appium][0m Welcome to Appium v4.0.1
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, port: [33m62201[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;86m[HTTP][0m Appium REST http interface listener started on http://0.0.0.0:62201/wd/hub
+[38;5;86m[HTTP][0m You can provide the following URLs in your client code to connect to this server:
+	http://192.168.100.21:62201/wd/hub
+	http://127.0.0.1:62201/wd/hub (only accessible from the same host)
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@10.4.0 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 5 ms - 110
+[38;5;86m[HTTP][0m --> GET /wd/hub/status 
+[38;5;86m[HTTP][0m <-- GET /wd/hub/status 200 1 ms - 110
+[38;5;86m[HTTP][0m --> POST /wd/hub/session {"capabilities":{"firstMatch":[{"appium:appWaitActivity":"","appium:appium:disableWindowAnimation":true,"appium:appium:ignoreUnimportantViews":true,"appium:appium:resetKeyboard":true,"appium:appium:unicodeKeyboard":true,"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceId":"","appium:deviceName":"Xiaomi 22081283G (Android 14)","appium:newCommandTimeout":1800,"appium:platformVersion":"14","appium:systemPort":8296,"appium:udid":"USRO599PEQMB79LR","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:appWaitActivity":"","appium:appium:disableWindowAnimation":true,"appium:appium:ignoreUnimportantViews":true,"appium:appium:resetKeyboard":true,"appium:appium:unicodeKeyboard":true,"appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceId":"","appium:deviceName":"Xiaomi 22081283G (Android 14)","appium:newCommandTimeout":1800,"appium:platformVersion":"14","appium:systemPort":8296,"appium:udid":"USRO599PEQMB79LR","platformName":"ANDROID"}}
+[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: desiredCapabilities
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\muham\.appium\node_modules\appium-uiautomator2-driver
+[38;5;179m[AppiumDriver@1ffd][0m Appium v4.0.1 creating new AndroidUiautomator2Driver (v10.4.0) session
+[38;5;179m[AppiumDriver@1ffd][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;179m[AppiumDriver@1ffd][0m Appium's BaseDriver version is 11.0.1
+[38;5;179m[AppiumDriver@1ffd][0m AndroidUiautomator2Driver's BaseDriver version is 11.0.1
+[38;5;-89m[AndroidUiautomator2Driver@1199][0m The following provided capabilities were not recognized by this driver:
+[38;5;-89m[AndroidUiautomator2Driver@1199][0m   resetKeyboard
+[38;5;-89m[AndroidUiautomator2Driver@1199][0m   deviceId
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Session created with session id: 483c2518-468b-4f0b-b198-c74ba625db89
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Found 1 'build-tools' folders under 'C:\Users\muham\.katalon\tools\android_sdk' (newest first):
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m     C:\Users\muham\.katalon\tools\android_sdk\build-tools\29.0.3
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\muham\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Retrieving device list
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Using device: USRO599PEQMB79LR
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Subscribing 1199e631-928b-4ff3-85f7-081ff9538866 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Subscribing 1199e631-928b-4ff3-85f7-081ff9538866 to topic 'uiautomator2:sessionUdidContended'
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Subscribing 1199e631-928b-4ff3-85f7-081ff9538866 to topic 'uiautomator2:sessionUdidReleased'
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Unsubscribing 1199e631-928b-4ff3-85f7-081ff9538866 from topic 'uiautomator2:sessionUdidContended'
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Unsubscribing 1199e631-928b-4ff3-85f7-081ff9538866 from topic 'uiautomator2:sessionUdidReleased'
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\muham\.katalon\tools\android_sdk\platform-tools\adb.exe'
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Relaxing hidden api policy
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\muham\.katalon\tools\android_sdk\build-tools\29.0.3\aapt2.exe'
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m The 'unicodeKeyboard' capability has been deprecated and will be removed. Set the 'hideKeyboard' capability to 'true' in order to make the on-screen keyboard invisible.
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Server packages are not going to be (re)installed
+[38;5;28m[483c2518][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Starting UIAutomator2 server 11.6.1
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Using UIAutomator2 server from 'C:\Users\muham\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v11.6.1.apk' and test from 'C:\Users\muham\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m socket hang up
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m socket hang up
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Screen already unlocked, doing nothing
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Unsubscribing 1199e631-928b-4ff3-85f7-081ff9538866 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Subscribing 1199e631-928b-4ff3-85f7-081ff9538866 to topic 'uiautomator2:sessionUdidClaimed'
+[38;5;28m[483c2518][0m[38;5;179m[AppiumDriver@1ffd][0m New AndroidUiautomator2Driver session created successfully, session 483c2518-468b-4f0b-b198-c74ba625db89 added to master session list
+[38;5;86m[HTTP][0m <-- POST /wd/hub/session 200 3877 ms - 1260
+[38;5;86m[HTTP][0m --> GET /status 
+[38;5;86m[HTTP][0m <-- GET /status 404 18 ms - 1705
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/timeouts {"implicit":60000}
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/timeouts 200 4 ms - 14
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/execute/sync {"args":[],"script":"mobile: getSystemBars"}
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/execute/sync 200 89 ms - 150
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/execute/sync {"args":[{"appId":"com.saucelabs.mydemoapp.android","bundleId":"com.saucelabs.mydemoapp.android"}],"script":"mobile: activateApp"}
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: bundleId
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- POST /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/execute/sync 200 168 ms - 14
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/source {}
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- GET /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/source 200 81 ms - 10852
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> GET /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/screenshot {}
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- GET /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89/screenshot 200 393 ms - 62684
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m --> DELETE /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89 {}
+[38;5;28m[483c2518][0m[38;5;123m[BaseDriver][0m Unsubscribing 1199e631-928b-4ff3-85f7-081ff9538866 from topic 'uiautomator2:sessionUdidClaimed'
+[38;5;28m[483c2518][0m[38;5;-89m[AndroidUiautomator2Driver@1199][0m Restoring hidden api policy to the device default configuration
+[38;5;28m[483c2518][0m[38;5;179m[AppiumDriver@1ffd][0m Removing session 483c2518-468b-4f0b-b198-c74ba625db89 from our master session list
+[38;5;28m[483c2518][0m[38;5;86m[HTTP][0m <-- DELETE /wd/hub/session/483c2518-468b-4f0b-b198-c74ba625db89 200 921 ms - 14
